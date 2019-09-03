@@ -45,20 +45,20 @@
 | updated_at     | datetime      | not null                  |
 
 *will update filters later*
-filters - spot locations
-amenaties - boolean - array?
-do i need an array of available spots?
-should i implement reviews?
-essentials?
-locations - array? do i need to track locations
+* filters - spot locations
+* amenaties - boolean - array?
+* do i need an array of available spots?
+* should i implement reviews?
+* essentials?
+* locations - array? do i need to track locations
 
 *--------------------------------------*
 should we have one giant table?
 *--------------------------------------*
 
-users has many spots
-users are also a guest
-a guest belongs to a booking
+* users has many spots
+* users are also a guest
+* a guest belongs to a booking
 
-a spot belongs to a host
-a guest can book one spot
+* a spot belongs to a host
+* a guest can book one spot
