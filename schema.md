@@ -11,26 +11,33 @@
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
 
+- users has many bookings
+- user has many spots
+---
 
 ## Bookings
 
-| column name    | data type     | details                   |
-| ---------------|:-------------:| --------------------------:
-| `id`             | integer       | not null, primary key     |
+| column name      | data type     | details                         |
+| -----------------|:-------------:| --------------------------------:
+| `id`             | integer       | not null, primary key           |
 | `guest_id`       | integer       | not null, indexed, foreign key  |
 | `spot_id`        | integer       | not null, indexed, foreign key  |
-| `num_guest`      | integer       | not null                  |
-| `total_price`    | integer       | not null                  |
-| `check_in`       | date          | not null                  |
-| `check_out`      | date          | not null                  |
-| `created_at`     | datetime      | not null                  | 
-| `updated_at`     | datetime      | not null                  |
+| `num_guest`      | integer       | not null                        |
+| `total_price`    | integer       | not null                        |
+| `check_in`       | date          | not null                        |
+| `check_out`      | date          | not null                        |
+| `created_at`     | datetime      | not null                        | 
+| `updated_at`     | datetime      | not null                        |
 
+- bookings belongs to a guest
+- bookings belong to a spot
+
+---
 
 ## Spots
 
-| column name    | data type     | details                   |
-| ---------------|:-------------:| --------------------------:
+| column name      | data type     | details                   |
+| -----------------|:-------------:| -------------------------:|
 | `id`             | integer       | not null, primary key     |
 | `host_id`        | integer       | not null, indexed, foreign key  |
 | `title`          | string        | not null                  |
@@ -43,9 +50,15 @@
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
 
+- spot has many bookings
+- spot belongs to a host
+- 
+---
+
+
 *will update filters later*
-* filters - spot locations
-* amenaties - boolean - array?
+* filters - spot locations - boolean
+* amenities - boolean - array?
 * do i need an array of available spots?
 * should i implement reviews?
 * essentials?
@@ -54,10 +67,3 @@
 *--------------------------------------*
 should we have one giant table?
 *--------------------------------------*
-
-* users has many spots
-* users are also a guest
-* a guest belongs to a booking
-
-* a spot belongs to a host
-* a guest can book one spot
