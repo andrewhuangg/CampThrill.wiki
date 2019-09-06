@@ -4,29 +4,36 @@ placeholder, a HIPCAMP clone, an online marketplace that helps people discover a
 
 ## 1. Hosting on Heroku
 
-## 2. New account creation, login, and guest/demo login
+## 2. Production README
+* provides how the app will work
+* what were my thoughts when creating each feature
+
+## 3. User Auth/ New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (booking & hosting)
+* create, read, update, destroy
 
 
-## 3. Homepage & Discoveries
+## 4. Homepage & Discoveries
 * Users are presented a variety of places to discover on homepage
+* Users are presented campsites based on filter 
 * Allow filter by dates
 
 
-## 4. Search & Navigation
-* Users can search for available campsites (placeholder for theme) based on location, activities and amenitties offered.
+## 4. Spots Search
+* Users can search for available campsites (placeholder for theme) based on location, activities and amenitities offered.
 * Google Maps API
 
 
-## 5. Showpage & Filter
-* Users are presented campsites based on filter 
+## 6. Bookings 
+* Users can request to book
+* Bookings form
+* create, read, update, destroy
 
 
-## 6. Carousel 
-* Presented campsites have the ability to scroll left and right on homepage, discoveries, and presented options.
-
-
-## 7. Hosting and Booking
-* logged in users have the option to host and book
+## 7. Spots
+* Presented with spot index with x amount of spots. 
+* Each spot will take you to a show page for that spot.
+* Cards/Blobs will have the carousel function.
+* create, read, update, destroy
