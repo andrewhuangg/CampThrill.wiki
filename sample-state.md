@@ -5,31 +5,31 @@
       1: {
         id: 1,
         spot_id: 1,
-        first_name: 'andrew',
-        last_name: 'huang',
+        firstName: 'andrew',
+        lastName: 'huang',
         email: 'andrewhuangg@appacademy.com',
       }
     },
     bookings: {
       1: {
-        guest_id: 1,
-        spot_id: 1,
-        num_guest: 4,
-        total_price: 150,
-        check_in: 9/3/2019,
-        check_out: 9/6/2019,
+        guestId: 1,
+        spotId: 1,
+        numGuest: 4,
+        totalPrice: 150,
+        checkIn: 9/3/2019,
+        checkOut: 9/6/2019,
       }
     },
     spots: {
       1: {
         id: 1,
-        host_id, 1,
+        hostId, 1,
         title: 'the great escape',
         description: 'fyre festival',
         price: 150,
-        group_size: 4,
+        groupSize: 4,
         filter: 'pets allowed',
-        picture_url 'tofu@appacademy.com',
+        pictureUrl 'tofu@appacademy.com',
       }
     }
   },
