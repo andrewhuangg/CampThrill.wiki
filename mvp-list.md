@@ -12,7 +12,7 @@ placeholder, a HIPCAMP clone, an online marketplace that helps people discover a
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (booking & hosting)
-* create, read, update, destroy
+* Will have CRUD functionality
 
 
 ## 4. Homepage & Discoveries
@@ -29,11 +29,11 @@ placeholder, a HIPCAMP clone, an online marketplace that helps people discover a
 ## 6. Bookings 
 * Users can request to book
 * Bookings form
-* create, read, update, destroy
+* Will have CRUD functionality
 
 
 ## 7. Spots
 * Presented with spot index with x amount of spots. 
 * Each spot will take you to a show page for that spot.
 * Cards/Blobs will have the carousel function.
-* create, read, update, destroy
+* Will have CRUD functionality
