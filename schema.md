@@ -41,12 +41,13 @@
 | `id`             | integer       | not null, primary key     |
 | `host_id`        | integer       | not null, indexed, foreign key  |
 | `title`          | string        | not null                  |
-| `description`    | string        | not null                  |
+| `description`    | text          | not null                  |
 | `price`          | integer       | not null                  |
+| `lat`            | float         | not null                  |
+| `lng`            | float         | not null                  |
 | `group_size`     | integer       | not null                  |
 | `filter`         | boolean       | not null                  |
 | `amenities`      | boolean       | not null                  |
-| `picture_url`    | string        | not null                  |
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
 
