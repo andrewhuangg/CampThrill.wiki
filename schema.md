@@ -53,7 +53,6 @@
 
 - spot has many bookings
 - spot belongs to a host
-- 
 ---
 
 
@@ -64,7 +63,4 @@
 * should i implement reviews?
 * essentials?
 * locations - array? do i need to track locations
-
-*--------------------------------------*
-should we have one giant table?
-*--------------------------------------*
+* should we have one giant table?
