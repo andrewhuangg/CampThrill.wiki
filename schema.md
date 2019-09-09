@@ -55,6 +55,19 @@
 - spot belongs to a host
 ---
 
+## Reviews
+
+| column name      | data type     | details                   |
+| -----------------|:-------------:| -------------------------:|
+| `id`             | integer       | not null, primary key     |
+| `user_id`        | integer       | not null, indexed, foreign key  |
+| `title`          | string        | not null                  |
+| `review`         | text          | not null                  |
+| `date`           | integer       | not null                  |
+
+
+---
+
 
 *will update filters later*
 * filters - spot locations - boolean
