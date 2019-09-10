@@ -1,6 +1,6 @@
 # MVP LIST
 
-placeholder, a HIPCAMP clone, an online marketplace that helps people discover and book/host unique camping experiences.
+CampThrill, a HIPCAMP clone, an online marketplace that helps people discover and book/host unique camping experiences.
 
 ## 1. Hosting on Heroku
 
