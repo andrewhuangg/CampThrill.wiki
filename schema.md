@@ -60,11 +60,12 @@
 | column name      | data type     | details                   |
 | -----------------|:-------------:| -------------------------:|
 | `id`             | integer       | not null, primary key     |
-| `user_id`        | integer       | not null, indexed, foreign key  |
+| `author_id`      | integer       | not null, indexed, foreign key  |
+| `spot_id`        | integer       | not null, indexed, foreign key  |
 | `title`          | string        | not null                  |
-| `review`         | text          | not null                  |
-| `date`           | integer       | not null                  |
-
+| `body`           | text          | not null                  |
+| `created_at`     | datetime      | not null                  |
+| `updated_at`     | datetime      | not null                  |
 
 ---
 
