@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        spot_id: 1,
+        spotId: 1,
         firstName: 'andrew',
         lastName: 'huang',
         email: 'andrewhuangg@appacademy.com',
@@ -29,9 +29,17 @@
         price: 150,
         groupSize: 4,
         filter: 'pets allowed',
-        pictureUrl 'tofu@appacademy.com',
       }
-    }
+    },
+    reviews: {
+     1: {
+        id: 1,
+        authorId, 1,
+        spotId: 1,
+        title: 'fyre festival',
+        body: 'ooof',
+        groupSize: 4,
+      }
   },
   ui: {
     loading: true/false
@@ -42,6 +50,6 @@
     date: ['invalid date'],
     email: ['invalid email'],
   },
-  session: { current_user_id: 1 }
+  session: { currentUserId: 1 }
 }
 ```
