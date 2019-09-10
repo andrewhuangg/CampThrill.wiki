@@ -1,25 +1,36 @@
 Our components are organized as follows:
 
-* Root
-* App
-* NavBar
-* Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * (Main components go here!)
+    * `Footer`
 
---- 
-### everything below will be rendered between navbar and footer
+---
 
-`/` `Home Page` 
+* `/`
+  * `home` 
+ 
+* `/login`
+  * `SessionForm`
 
-* / splash component / search component / bookings component / spot show component
+* `/signUp`
+  * `SessionForm`
 
-`/login` `Login & Logout` 
+* `/spots`
+  * `SpotsIndex`
+  * `SpotsIndexItems`
+  * `Map`
 
-*/ session form
+* `/spots/:spotId`
+  * `SpotsShowPage`
+  * `ReviewForm`
+  * `BookingForm`
+  * `ReviewsIndex`
 
-`/index` `SpotIndex` 
+* `/spots/:spotId/edit`
+  * `SpotsEditPage
 
-*/ spot index component / spot index items 
+* `/search`
+  * `Search`
 
-`/bookings` `BookingsForm` 
-
-*/ bookings form component / multiple filter component / review component
