@@ -1,9 +1,9 @@
-## Users
+## `users`
 
 | column name      | data type     | details                   |
 | -----------------|:-------------:| --------------------------:
 | `id`             | integer       | not null, primary key     |
-| `first_name`     | string        | not null                  |
+| `first_name`     | string        | not null, indexed         |
 | `last_name`      | string        | not null                  |
 | `email`          | string        | not null, indexed, unique |
 | `password_digest`| string        | not null                  |  
@@ -11,11 +11,14 @@
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
 
-- users has many bookings
-- user has many spots
+* index on `email` and `session_token`
+
+- users `has many` bookings
+- user `has many` spots
+- user `has many` reviews
 ---
 
-## Bookings
+## `bookings`
 
 | column name      | data type     | details                         |
 | -----------------|:-------------:| --------------------------------:
@@ -29,12 +32,14 @@
 | `created_at`     | datetime      | not null                        | 
 | `updated_at`     | datetime      | not null                        |
 
-- bookings belongs to a guest
-- bookings belong to a spot
+* indexed on `guest_id` and `spot_id`
+
+- bookings `belongs` to a guest
+- bookings `belong` to a spot
 
 ---
 
-## Spots
+## `spots`
 
 | column name      | data type     | details                   |
 | -----------------|:-------------:| -------------------------:|
@@ -51,11 +56,14 @@
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
 
-- spot has many bookings
-- spot belongs to a host
+* indexed on `host_id`
+
+- spot `has many` bookings
+- spot `belongs` to a host
+- spot `has many` reviews
 ---
 
-## Reviews
+## `reviews`
 
 | column name      | data type     | details                   |
 | -----------------|:-------------:| -------------------------:|
@@ -69,6 +77,10 @@
 
 ---
 
+* indexed on `author_id` and `spot_id`
+
+* reviews `belongs to` author
+* reviews `belongs to` a spot
 
 *will update filters later*
 * filters - spot locations - boolean
