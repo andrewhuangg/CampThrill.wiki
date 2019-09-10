@@ -9,7 +9,6 @@ CampThrill, a HIPCAMP clone, an online marketplace that helps people discover an
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (booking & hosting)
-* Will have CRUD functionality
 
 
 ## 3. Spots (CRUD 4 days)
