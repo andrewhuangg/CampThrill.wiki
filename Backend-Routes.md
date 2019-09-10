@@ -23,7 +23,7 @@
 
 `GET /api/bookings/:id` - show bookings
 
-`POST /api/spots/:spot_id/bookings` - creates booking
+`POST /api/bookings` - creates booking
 
 `PATCH /api/bookings/:id` - edit booking
 
