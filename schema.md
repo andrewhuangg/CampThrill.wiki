@@ -51,7 +51,6 @@
 | `lat`            | float         | not null                  |
 | `lng`            | float         | not null                  |
 | `group_size`     | integer       | not null                  |
-| `filter`         | boolean       | not null                  |
 | `amenities`      | boolean       | not null                  |
 | `created_at`     | datetime      | not null                  | 
 | `updated_at`     | datetime      | not null                  |
