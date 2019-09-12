@@ -25,8 +25,6 @@
 
 `POST /api/bookings` - creates booking
 
-`PATCH /api/bookings/:id` - updating booking
-
 `DELETE /api/bookings/:id` - remove booking
 
 ---
