@@ -25,7 +25,7 @@
 
 `POST /api/bookings` - creates booking
 
-`PATCH /api/bookings/:id` - edit booking
+`PATCH /api/bookings/:id` - updating booking
 
 `DELETE /api/bookings/:id` - remove booking
 
@@ -35,6 +35,12 @@
 `GET /api/spots` - index spots
 
 `GET /api/spots/:id` - show spots
+
+`POST /api/spots` - create spot
+
+`PATCH /api/spots/:id` - update spot
+
+`DELETE /api/spots/:id - remove spot
 
 ---
 `reviews`
