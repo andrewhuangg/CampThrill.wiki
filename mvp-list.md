@@ -11,19 +11,20 @@ CampThrill, a HIPCAMP clone, an online marketplace that helps people discover an
 * Users can't use certain features without logging in (booking & hosting)
 
 
-## 3. Spots (4 days)
+## 3. Spots (CRUD 4 days)
 * Presented with spot index with x amount of spots. 
 * Each spot will take you to a show page for that spot.
 * Cards/Blobs will have the carousel function.
 * Users are presented a variety of places to discover on homepage
 * Users are presented campsites based on filter 
 * Allow filter by dates
+* Will have CRUD functionality
 
 
 ## 4. Bookings (CRUD 2 days)
 * Users can request to book
 * Bookings form
-* Will have CRUD functionality
+
 
 
 ## 5. Spots Search (2 days)
