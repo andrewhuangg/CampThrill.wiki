@@ -36,12 +36,6 @@
 
 `GET /api/spots/:id` - show spots
 
-`POST /api/spots` - create spot
-
-`PATCH /api/spots/:id` - edit spots
-
-`DELETE /api/spot/:id` - remove a spot
-
 ---
 `reviews`
 
