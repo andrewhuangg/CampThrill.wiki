@@ -40,7 +40,7 @@
 
 `PATCH /api/spots/:id` - update spot
 
-`DELETE /api/spots/:id - remove spot
+`DELETE /api/spots/:id` - remove spot
 
 ---
 `reviews`
