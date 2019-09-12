@@ -1,6 +1,6 @@
 # Welcome to the CampThrill wiki!
 
-[CampThrill Live]()
+[CampThrill Live](https://campthrill.herokuapp.com/)
 
 ---
 
